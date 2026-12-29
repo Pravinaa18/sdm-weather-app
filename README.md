@@ -2,6 +2,8 @@
 
 A dependency-free weather web app built with plain HTML, CSS, and JavaScript using `fetch()` and the free [Open-Meteo](https://open-meteo.com/) APIs (no API key or signup required).
 
+**Live demo:** <https://pravinaa18.github.io/sdm-weather-app/>
+
 ## Run
 
 Serve the folder over HTTP (recommended, so the browser allows all API calls):
